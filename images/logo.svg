@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="56" fill="#111" stroke="#c9a86a" stroke-width="4"/>
+  <text x="60" y="52" text-anchor="middle" font-family="Arial" font-size="16" fill="#c9a86a" font-weight="700">BARBER</text>
+  <text x="60" y="74" text-anchor="middle" font-family="Arial" font-size="16" fill="#c9a86a" font-weight="700">&amp; BREW</text>
+</svg>
